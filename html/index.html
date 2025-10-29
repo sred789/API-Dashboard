@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>API Dashboard Project</title>
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body>
+    <h1 class="main-title">JavaScript API Dashboard</h1>
+    <div class="grid-container">
+      <section class="grid-item" id="dog-api">
+        <h2>🐶 Random Dog</h2>
+        
+        <div class="output" id="dog-output"></div>
+        <button onclick="getDogImage()">Get Dog</button>
+      </section>
+
+      <section class="grid-item" id="cat-api">
+        <h2>🐱 Random Cat</h2>
+        
+        <div class="output" id="cat-output"></div>
+        <button onclick="getCatImage()">Get Cat</button>
+      </section>
+
+      <section class="grid-item" id="weather-api">
+        <h2>☀️ Weather Info</h2>
+        <p>Enter US city or zipcode here: </p>
+        <input id="weather-city-input"></input>
+        
+        <div class="output" id="weather-output"></div>
+        <button onclick="getWeather(getCityByCoordinates(cityInput.value))">Get Weather</button>
+      </section>
+
+      <section class="grid-item" id="currency-api">
+  <h2>💱 Currency Converter</h2>
+
+  <label for="base-currency">From:</label>
+  <select id="base-currency">
+    <option value="USD">USD - US Dollar</option>
+    <option value="EUR">EUR - Euro</option>
+    <option value="GBP">GBP - British Pound</option>
+    <option value="JPY">JPY - Japanese Yen</option>
+    <option value="CAD">CAD - Canadian Dollar</option>
+    <option value="AUD">AUD - Australian Dollar</option>
+  </select>
+
+  <label for="target-currency">To:</label>
+  <select id="target-currency">
+    <option value="EUR">EUR - Euro</option>
+    <option value="USD">USD - US Dollar</option>
+    <option value="GBP">GBP - British Pound</option>
+    <option value="JPY">JPY - Japanese Yen</option>
+    <option value="CAD">CAD - Canadian Dollar</option>
+    <option value="AUD">AUD - Australian Dollar</option>
+  </select>
+
+  
+  <div class="output" id="currency-output"></div>
+  <button onclick="getExchangeRate()">Compare</button>
+</section>
+
+      <section class="grid-item" id="movies-api">
+        <h2>🎮 Trending Movies</h2>
+        
+        <div class="output" id="movies-output"></div>
+        <button onclick="getMovies()">Get Movies</button>
+      </section>
+
+      <section class="grid-item" id="github-api">
+        <h2>🧑‍💻 GitHub User</h2>
+        <p>Enter a github username here: </p>
+        <input id="github-user-input"></input>
+        <div class="output" id="github-output"></div>
+        <button onclick="getGitHubUser(githubInput.value)">Get User</button>
+      </section>
+
+      <section class="grid-item" id="joke-api">
+        <h2>🤣 Random Joke</h2>
+        
+        <div class="output" id="joke-output"></div>
+        <button onclick="getJoke()">Get Joke</button>
+      </section>
+
+      <section class="grid-item" id="poke-api">
+        <h2>PokeAPI/PublicAPI</h2>
+        <p>Enter a pokemon here: </p>
+        <input id="pokemon-input"></input>
+        <div class="output" id="pokemon-output"></div>
+        <button onclick="getPokemon(pokeInput.value)">Show One</button>
+      </section>
+    </div>
+
+    <script src="../javascript/dog.js"></script>
+    <script src="../javascript/weather.js"></script>
+    <script src="../javascript/joke.js"></script>
+    <script src="../javascript/cat.js"></script>
+    <script src="../javascript/currency.js"></script>
+    <script src="../javascript/github.js"></script>
+    <script src="../javascript/pokemon.js"></script>
+    <script src="../javascript/movie.js"></script>
+    
+  </body>
+</html>
